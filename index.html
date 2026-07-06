@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI ChatBot</title>
+    <!-- Tailwind css cdn -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- external CSS link -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-purple-50 min-h-screen flex items-center justify-center p-4">
+    <div class="bg-white rounded-2x1 shadow-2x1 max-w-2x1 w-full sm:p-6">
+        <h1 class="text-2x1 sm:text-3x1 font-bold text-center text-gray-800 sm:mb-2">
+            Captain AI ChatBot
+        </h1>
+        <div id="chat-container" class="bg-gray-50 rounded-x1 p-4 h-[500px] sm:h-[500px] overflow-y-auto mb-1">
+            <div id="div1" class="flex flex-col items-end space-y-2 mb-5"></div>
+            <div id="div2" class="flex flex-col items-start space-y-2"></div>
+        </div>
+        <div class="flex gap-2">
+            <input type="text" placeholder="send a message" class="flex-1 border border-gray-300 rounded-lg px-3 sm:px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+            <button id="btn" class="bg-blue-500 hover:bg-blue-600 text-white font-semibold px-4 sm:px-6 py-2 rounded-lg transition duration-200 text-sm sm:text-base white-nowrap min-w-0">Send</button>
+        </div>
+        <div class="clear-container">
+            <button id="clear" class="bg-red-500 hover:bg-red-700 text-white font-semibold px-4 sm:px-6 py-2 rounded-lg transition duration-200 text-sm sm:text-base white-nowrap min-w-0">Clear Chat</button>
+        </div>        
+    </div>
+    <script type="text/javascript" src="js/ai_practice.js"></script>
+</body>
+</html>
